@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">KanaPad</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_practice">Trazos</string>
+    <string name="nav_vocab">Palabras</string>
+    <string name="nav_games">Juegos</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_listen">Escuchar pronunciación</string>
+    <string name="cd_favorite">Marcar como favorito</string>
+    <string name="cd_stats">Ver progreso y ajustes</string>
+    <string name="cd_undo">Deshacer trazo</string>
+    <string name="cd_clear">Limpiar lienzo</string>
+    <string name="cd_play_strokes">Animar orden de trazos</string>
+    <string name="cd_toggle_guide">Mostrar u ocultar guía</string>
+    <string name="cd_free_pad">Abrir pizarra libre</string>
+</resources>
